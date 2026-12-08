@@ -1,0 +1,243 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b1424;
+    color: #f1f5f9;
+}
+
+header {
+    background-image: url("../img/logosite.webp");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 2px solid #2563eb;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    color: #93c5fd;
+    font-size: 30px;
+
+}
+
+header p {
+    color: #cbd5e1;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.banner {
+    background: linear-gradient(120deg, #142b4d, #1d4ed8);
+    border: 1px solid #93c5fd;
+    border-radius: 15px;
+    padding: 65px 30px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.banner h2 {
+    font-size: 36px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    color: #dbeafe;
+    font-size: 17px;
+}
+
+.titulo-secao {
+    color: #93c5fd;
+    font-size: 28px;
+    border-left: 5px solid #2563eb;
+    padding-left: 12px;
+    margin-bottom: 25px;
+}
+
+.listar-filmes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+#mensagemVazia {
+    color: #cbd5e1;
+    text-align: center;
+    padding: 30px;
+}
+
+.card-filme {
+    background-color: #142238;
+    border: 1px solid #64748b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-filme:hover {
+    transform: translateY(-6px);
+    border-color: #60a5fa;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.2);
+}
+
+.capa {
+    width: 100%;
+    height: 320px;
+    background-color: #1e293b;
+    overflow: hidden;
+}
+
+.capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.info-filme {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.info-filme h3 {
+    color: #93c5fd;
+    font-size: 21px;
+}
+
+.info-filme p {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.acoes-card {
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+button {
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.03);
+}
+
+.acoes-card button {
+    width: 100%;
+    background-color: #2563eb;
+    border: 1px solid #93c5fd;
+}
+
+.acoes-card button:hover {
+    background-color: #1e40af;
+}
+
+footer {
+    background-color: #101e35;
+    border-top: 1px solid #64748b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .banner {
+        padding: 40px 20px;
+    }
+
+    .banner h2 {
+        font-size: 27px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 25px;
+    border-top: 2px solid #93c5fd;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer-logo {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+footer h3 {
+    color: #93c5fd;
+    font-size: 15px;
+}
+
+footer p {
+    font-size: 10px;
+    color: #cbd5e1;
+}

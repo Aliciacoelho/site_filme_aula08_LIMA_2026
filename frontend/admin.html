@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeleMax | Administração</title>
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>🎬 TeleMax</h1>
+            <p>Painel administrativo</p>
+        </div>
+
+        <a href="index.html">Voltar para o catálogo</a>
+    </header>
+
+    <main class="container">
+
+        <h2>Gerenciar filmes</h2>
+        <p class="subtitulo">Cadastre, edite e organize os filmes do catálogo.</p>
+
+        <section class="formulario">
+
+            <h3 id="tituloFormulario">Cadastrar novo filme</h3>
+
+            <form id="formFilme">
+
+                <input type="hidden" id="filmeId">
+
+                <div>
+                    <label for="nome">Nome do filme:</label>
+                    <input type="text" id="nome" required>
+                </div>
+
+                <div>
+                    <label for="categoria">Categoria:</label>
+                    <select id="categoria" required>
+                        <option value="">Selecione</option>
+                        <option value="Ação">Ação</option>
+                        <option value="Aventura">Aventura</option>
+                        <option value="Comédia">Comédia</option>
+                        <option value="Drama">Drama</option>
+                        <option value="Fantasia">Fantasia</option>
+                        <option value="Ficção científica">Ficção científica</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Terror">Terror</option>
+                        <option value="Animação">Animação</option>
+                    </select>
+                </div>
+
+                <div class="campo-completo">
+                    <label for="descricao">Sinopse:</label>
+                    <textarea id="descricao" rows="4" required></textarea>
+                </div>
+
+                <div>
+                    <label for="estudio">Estúdio:</label>
+                    <input type="text" id="estudio" required>
+                </div>
+
+                <div>
+                    <label for="duracao">Duração (minutos):</label>
+                    <input type="number" id="duracao" min="1" required>
+                </div>
+
+                <div class="campo-completo">
+                    <label for="imagem_url">URL da imagem do filme:</label>
+                    <input type="url" id="imagem_url" required>
+                </div>
+
+                <div>
+                    <label for="data_lancamento">Data de lançamento:</label>
+                    <input type="date" id="data_lancamento">
+                </div>
+
+                <div>
+                    <label for="classificacao">Classificação indicativa:</label>
+                    <select id="classificacao" required>
+                        <option value="">Selecione</option>
+                        <option value="Livre">Livre</option>
+                        <option value="10 anos">10 anos</option>
+                        <option value="12 anos">12 anos</option>
+                        <option value="14 anos">14 anos</option>
+                        <option value="16 anos">16 anos</option>
+                        <option value="18 anos">18 anos</option>
+                    </select>
+                </div>
+
+                <div class="campo-completo acoes">
+                    <button type="submit" id="btnSalvar">Cadastrar filme</button>
+                    <button type="button" id="btnCancelar" hidden>
+                        Cancelar edição
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="tabela-filmes">
+
+            <h3>Filmes cadastrados</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Filme</th>
+                        <th>Categoria</th>
+                        <th>Estúdio</th>
+                        <th>Duração</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabelaFilmes"></tbody>
+            </table>
+
+            <p id="mensagemVazia"></p>
+
+        </section>
+
+    </main>
+    <script src="../js/admin.js"></script>
+
+</body>
+</html>
